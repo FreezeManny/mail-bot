@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.3](https://github.com/FreezeManny/mail-bot/compare/mail-bot-v0.1.2...mail-bot-v0.1.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** bump alpine from 3.24 to 3.25 ([#16](https://github.com/FreezeManny/mail-bot/issues/16)) ([430f9c3](https://github.com/FreezeManny/mail-bot/commit/430f9c3cfda0fc1496e066d0d35b33f943a0f08c))
+* **deps:** bump github.com/emersion/go-imap/v2 ([#17](https://github.com/FreezeManny/mail-bot/issues/17)) ([5dc23bc](https://github.com/FreezeManny/mail-bot/commit/5dc23bcf2407f1290271e310fbd3b134f4c88f24))
+* pipeline not running ([#19](https://github.com/FreezeManny/mail-bot/issues/19)) ([4ef1b3e](https://github.com/FreezeManny/mail-bot/commit/4ef1b3ef8b8a4992fafc76dceadbdd7f0e6028b2))
+
 ## [0.1.2](https://github.com/FreezeManny/mail-bot/compare/mail-bot-v0.1.1...mail-bot-v0.1.2) (2026-11-21)
 
 
